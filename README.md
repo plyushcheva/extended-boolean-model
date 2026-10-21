@@ -1,6 +1,6 @@
 # STACK SEARCH // Extended Boolean Engine
 
-Advanced information retrieval system built for **BI-VWM** course at **FIT CTU**. This engine processes 5,000 Stack Overflow Q&A threads using an **Extended Boolean Model (p-norm)**.
+Advanced information retrieval system built for **BI-VWM** course at **FIT CTU**. This engine processes 10,000 Stack Overflow Q&A threads using an **Extended Boolean Model (p-norm)**.
 
 ## Key Features
 
